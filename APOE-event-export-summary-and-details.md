@@ -21,7 +21,7 @@
 [numeric.evt](#numeric) |Partial|40 |3,1| Have not seen Bi-level example yet.  Uncertain what bytes 4-7 represent.
 ~pH.evt~ | | ||Empty files
 ~ph.nvt~ || ||Empty files
-[plm.evt](#plm) | Done | 16 |9,2| Uncertain regarding last 2 bytes (10 64; 10 60; 10 192); in some files (1958_10-31-2003) this is just 10 0 for all records ...
+[plm.evt](#plm) | Done | 16 |9,2| Uncertain regarding last 2 bytes (10 64; 10 60; 10 192); in some files this is just 10 0 for all records ...
 [plm.nvt](#plm) |  |  || 
 ~rditag.evt~ | None | || Empty event file.
 [resp.evt](#resp)|Done w/unknown subcategory|48|7,|Need to verify that 33 is _w/Arousal and Desat_
