@@ -3,7 +3,7 @@
 ### arousal.nvt (2004)
 * Bytes per record: _52_
 * Code: _6,1_
-* Test case: evt=CLASS_codec.parseEmblaEvent('~/data/ssc/1558_11-18-2004/arousal.nvt',256,256);
+* Test case: evt=CLASS_codec.parseEmblaEvent('arousal.nvt',256,256);
 * Notes: Counter may be order placed.  Three unknowns.  
 
 |Offset|0    |4    |8    |9    |10   |12  |14  |16  |20  |48
@@ -32,8 +32,7 @@ a(:,end-3:end)
 * Bytes per record: _16_
 * Code: _6,1_
 * Test case: 
-> evt=CLASS_codec.parseEmblaEvent('\~/data/ssc/4686_3-21-2003/arousal.evt',256,256);  
-> evt=CLASS_codec.parseEmblaEvent('\~/data/ssc/4683_4-1-2003/arousal.evt',256,256);
+> evt=CLASS_codec.parseEmblaEvent('arousal.evt',256,256);  
 
 | Offset | 0   | 4   |8    | 9   | 10  | 12  | 14  
 |---:    |:---:|:---:|:---:|:---:|:---:|:---:|:---:
@@ -54,9 +53,8 @@ a(:,end-3:end)
 * Bytes per record: _20_
 * Code: _5,1_
 * Test cases: 
-> evt=CLASS_codec.parseEmblaEvent('~/data/ssc/4686_3-21-2003/BadData.evt',256,256);
-> evt=CLASS_codec.parseEmblaEvent('~/data/ssc/1558_11-18-2004/BadData.evt',256,256); - empty
-> evt=CLASS_codec.parseEmblaEvent('~/data/ssc/4463_12-16-2002/BadData.evt',256,256);
+> evt=CLASS_codec.parseEmblaEvent('BadData.evt',256,256);
+
 
 |Offset|0|4|8|9|10|14|16
 ---: |:---:|:---:|:---:|:---:|:---:| :---:| :---:
@@ -102,10 +100,7 @@ a(:,end-3:end)
 * Bytes per record: _12_
 * Code: _20, ?_
 * Test cases: 
-> evt=CLASS_codec.parseEmblaEvent('\~/data/ssc/4463_12-16-2002/custom.evt',256,256);
-> evt=CLASS_codec.parseEmblaEvent('\~/data/ssc/4679_2-17-2003/custom.evt',256,256);
-> evt=CLASS_codec.parseEmblaEvent('\~/data/ssc/4683_4-1-2003/custom.evt',256,256);
-> evt=CLASS_codec.parseEmblaEvent('\~/data/ssc/1558_11-18-2004/custom.evt',256,256); - empty
+> evt=CLASS_codec.parseEmblaEvent('custom.evt',256,256);
 
 |Offset|0|4| 5| 6|10
 ---: |:---:|:---:|:---:|:---:|:---:|
@@ -137,7 +132,7 @@ a(:,end-3:end)
 * Bytes per record: _48_
 * Code: _8,1_
 * Test cases: 
-> evt=CLASS_codec.parseEmblaEvent('~/data/ssc/4683_4-1-2003/desat.evt',256,256);
+> evt=CLASS_codec.parseEmblaEvent('desat.evt',256,256);
 
 |Offset|0    |4    |8    |9    |10   |12   |14   |16   |20   |24   |32   |40   
   ---: |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:
@@ -159,7 +154,7 @@ a(25:48)
 * Bytes per record: _80_
 * Code: _8,1_
 * Test cases: 
-> evt=CLASS_codec.parseEmblaEvent('~/data/ssc/1558_11-18-2004/desat.nvt',256,256);
+> evt=CLASS_codec.parseEmblaEvent('desat.nvt',256,256);
 
 |Offset|0    |4    |8    |9    |10   |12   |14   |16   |24   |32   |40   | 42  | 46  |48   |  76
   ---: |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
@@ -176,7 +171,7 @@ a(25:48)
 ### filesect.evt (2003)
 * Bytes per record: _528_
 * Code: _16,1_
-* Test cases:  _evt=CLASS_codec.parseEmblaEvent('\~/data/ssc/1958_10-31-2003/filesect.evt',256,256);_
+* Test cases:  _evt=CLASS_codec.parseEmblaEvent('filesect.evt',256,256);_
 
 |Offset|0    |4    |5    |6    |10  |10+2n (85-86)   |12+2n (87-106)*29   | 524-527|
   ---: |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
@@ -215,7 +210,7 @@ reshape(a(87:526),20,[])'
 ### hr.evt (2003)
 * Bytes per record: _32_
 * Code: _0,0_
-* Test cases:  _evt=CLASS_codec.parseEmblaEvent('\~/data/ssc/4682_3-26-2003/hr.evt',256,256);_
+* Test cases:  _evt=CLASS_codec.parseEmblaEvent('hr.evt',256,256);_
 
 |Offset|0    |4    |8    |9    |10  |12 |16|20|24|28
   ---: |:---:|:---:|:---:|:---:|:---:|:--:|:--:|:--:|:--:|:--:
@@ -252,11 +247,8 @@ a(:,13:32)
 * Bytes per record: _40_
 * Code: _3,_
 * Test cases: 
-  1. evt=CLASS_codec.parseEmblaEvent('\~/data/ssc/apoe/5534_4-28-2004/numeric.evt',256,256);
-  1. evt=CLASS_codec.parseEmblaEvent('\~/data/ssc/apoe/5225_10-9-2003/numeric.evt',256,256);
+  1. evt=CLASS_codec.parseEmblaEvent('numeric.evt',256,256);
 * Possibly corrupted test cases:
-  1. evt=CLASS_codec.parseEmblaEvent('\~/data/ssc/apoe/7060_5-7-2006/numeric.evt',256,256);
-  1. 5971_7-1-2004
   1. char(a(:,[1:8,15:16,25:32,end-4:end]))
 
 |Offset|0    |4    |8    |9    |10   |12   |14   |16   |24   |32   
@@ -283,7 +275,7 @@ a
 * Year: 2005
 * Bytes per record: _40_
 * Code: _3,_
-* Test cases: evt=CLASS_codec.parseEmblaEvent('\~/data/ssc/apoe/6932_8-31-2005/numeric.nvt',256,256);
+* Test cases: evt=CLASS_codec.parseEmblaEvent('numeric.nvt',256,256);
 
 Similar results, but stop sample is definitely strange...
 ```MATLAB
@@ -314,7 +306,7 @@ a =
 ### plm.nvt
 * Bytes per record: _52_
 * Code: _9,2_
-* Test cases:  _evt=CLASS_codec.parseEmblaEvent('\~/data/ssc/apoe/7443_8-13-2006/plm.nvt',256,256);_
+* Test cases:  _evt=CLASS_codec.parseEmblaEvent('plm.nvt',256,256);_
 
 |Offset|0    |4    |8    |9    |10   |12  |14  |16  |20  |48
 | ---: |:---:|:---:|:---:|:---:|:---:|:--:|:--:|:--:|:--:|:--:
@@ -403,7 +395,7 @@ a(x:y,49:52)
 ### resp.nvt (2004)
 * Bytes per record: _80_
 * Code: _7,?_
-* Test cases:  _evt=CLASS_codec.parseEmblaEvent('~/data/ssc/1558_11-18-2004/resp.nvt',256,256); _
+* Test cases:  _evt=CLASS_codec.parseEmblaEvent('resp.nvt',256,256); _
 
 |Offset      |0        |4          |8       |9              |10            | 12     |14      | 16     |40      |44   |     48     |76 |
 |---:        |:---:    |:---:      |:---:   |:---:          |:---:         |:---:   |:---:   |:---:   |:---:   |:---:|      :---:   |:---:   |
@@ -437,7 +429,7 @@ a(1:5,end-3:end)
 ### resp.evt (2003)
 * Bytes per record: _48_
 * Code: _7,?_
-* Test cases:  _evt=CLASS_codec.parseEmblaEvent('\~/data/ssc/4686_3-21-2003/resp.evt',256,256); _
+* Test cases:  _evt=CLASS_codec.parseEmblaEvent('resp.evt',256,256); _
 
 |Offset      |0        |4          |8       |9              |10            | 12     |14      | 16     |40   
 |---:        |:---:    |:---:      |:---:   |:---:          |:---:         |:---:   |:---:   |:---:   |:---:
@@ -479,7 +471,7 @@ a(1:5,17:end)
 ### snore.evt (2003)
 * Bytes per record: _16_
 * Code: _10,1_
-* Test cases:  _evt=CLASS_codec.parseEmblaEvent('\~/data/ssc/4682_3-26-2003/snore.evt',256,256);_
+* Test cases:  _evt=CLASS_codec.parseEmblaEvent('snore.evt',256,256);_
 
 |Offset|0    |4    |8    |9    |10   |12  |14
   ---: |:---:|:---:|:---:|:---:|:---:|:--:|:--:
@@ -503,7 +495,7 @@ a(1:5,17:end)
 ### snore.nvt (2004+)
 * Bytes per record: _52_
 * Code: _10,1_
-* Test cases:  _evt=CLASS_codec.parseEmblaEvent('\~/data/ssc/1558_11-18-2004/snore.nvt',256,256);_
+* Test cases:  _evt=CLASS_codec.parseEmblaEvent('snore.nvt',256,256);_
 
 |Offset|0    |4    |8    |9    |10   |12  |14  |16  |20  |24  | 28 |48
   ---: |:---:|:---:|:---:|:---:|:---:|:--:|:--:|:--:|:--:|:--:|:--:|:--:
@@ -542,7 +534,7 @@ a(:,25:52)
 ### stage.evt
 * Bytes per record: _12_
 * Code: _1,?_
-* Test cases:  _evt=CLASS_codec.parseEmblaEvent('\~/data/ssc/1558_11-18-2004/snore.nvt',256,256);_
+* Test cases:  _evt=CLASS_codec.parseEmblaEvent('snore.nvt',256,256);_
 
 | Offset | 0   | 4   |    5| 6   | 10  | 11  |12|
 |   ---: |:---:|:---:|:---:|:---:|:---:|:---:|:---:| 
